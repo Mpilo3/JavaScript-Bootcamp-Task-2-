@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Students Grading Scale</title>
+    <link rel="stylesheet" type="text/css" href="style.css">
+</head>
+<body>
+    <script src="script.js" type="text/javascript"></script>
+    <header>
+        <nav>
+            <p id="nav-title">Student Mark Grader & Enlister.</p>
+        </nav>
+    </header>
+    <main>
+        <div class="studentInfo">
+            <label>Full Name As A Student:<br>
+                <input id="studentName" placeholder="Enter your name..." required>
+            </label>
+        </div>
+        <div class="studentInfo">
+            <label>Enter Your Makrs(0-100):<br>
+                <input type="number" min="0" max="100" id="studentMark" placeholder="Enter your marks...." required>
+            </label>
+        </div>
+        <div id="submitButton" class="studentInfo">
+            <button id="submitbtn" onclick="submitBtn()" title="Click To Submit">
+                Submit
+            </button>
+        </div>
+        <div id="studentResults" class="studentInfo">
+            <h5>Results Are:</h5>
+            <p id="results">
+            </p>
+        </div>
+
+        <div id="submitedStudents" class="studentInfo">
+            <h4>Enlisted Students :</h4>
+            <ol id="studentList">
+            </ol>
+        </div>
+    </main>
+</body>
+</html>
